@@ -1,0 +1,9 @@
+{
+  "name": "meta-ads-analyzer",
+  "version": "0.1.0",
+  "description": "Analyze Meta (Facebook/Instagram) ad performance with actionable optimization insights",
+  "author": {
+    "name": "Dustin Thompson"
+  },
+  "keywords": ["meta", "facebook", "instagram", "ads", "marketing", "analytics", "performance"]
+}
